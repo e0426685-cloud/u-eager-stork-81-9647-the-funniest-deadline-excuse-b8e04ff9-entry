@@ -3,6 +3,7 @@
 import os
 
 ENTRY = "The deadline moved, I swear \u2014 it was right here yesterday, next to my motivation, and now both have left the building."
+# Gate: 1-120 characters, UTF-8, not only whitespace (competition.yaml gate).
 MAX_CHARS = 120
 
 
